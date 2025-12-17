@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hamkor — Taqdimot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #000;
+      color: #fff;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    .slide {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .slide h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    .slide h2 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: #ef4444; /* Qizil */
+    }
+
+    .slide p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto 1rem;
+      color: #e5e7eb;
+    }
+
+    .slide p.highlight {
+      color: #10b981; /* Yashil */
+      font-weight: 600;
+    }
+
+    .slide ul {
+      list-style: none;
+      padding: 0;
+      max-width: 700px;
+      margin: 1.5rem auto;
+    }
+
+    .slide li {
+      margin: 0.8rem 0;
+      font-size: 1.2rem;
+      line-height: 1.5;
+      color: #e5e7eb;
+    }
+
+    .slide li::before {
+      content: "• ";
+      color: #10b981;
+      font-weight: bold;
+    }
+
+    .accent-red {
+      color: #ef4444;
+    }
+
+    .accent-green {
+      color: #10b981;
+    }
+
+    /* Footer — pastda, lekin slaydlar tizimidan tashqari */
+    .global-footer {
+      text-align: center;
+      padding: 2rem;
+      color: #6b7280;
+      font-size: 0.95rem;
+      margin-top: 2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .slide h1 {
+        font-size: 2.2rem;
+      }
+      .slide h2 {
+        font-size: 1.8rem;
+      }
+      .slide p, .slide li {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Slayd 1: Sarlavha -->
+  <section class="slide" id="slide1">
+    <h1>HAMKOR</h1>
+    <p><span class="accent-green">Ish • Startap • Investor • Jamoa</span></p>
+    <p>Bitta platforma — cheksiz imkoniyatlar.</p>
+  </section>
+
+  <!-- Slayd 2: Muammo -->
+  <section class="slide" id="slide2">
+    <h2>Muammo</h2>
+    <ul>
+      <li>Ish qidiruvchilar — ish topa olmaydi.</li>
+      <li>Startapchilar — jamoa yoki mablag‘ topa olmaydi.</li>
+      <li>Investorlar — ishonchli loyihalarni qidirib yuradi.</li>
+      <li>Hamkorlik — tarqoq, noaniq, xavfsiz emas.</li>
+    </ul>
+    <p><span class="highlight">Natija:</span> Vaqt yo‘qotiladi. G‘oyalar o‘ladi. Imkoniyatlar qo‘ldan ketadi.</p>
+  </section>
+
+  <!-- Slayd 3: Yechim -->
+  <section class="slide" id="slide3">
+    <h2>Yechim</h2>
+    <p><span class="accent-green">HAMKOR</span> — barchasini birlashtiruvchi yagona platforma.</p>
+    <ul>
+      <li>Mutaxassislar <span class="accent-green">ish topadi</span></li>
+      <li>Startapchilar <span class="accent-green">jamoa va mablag‘ topadi</span></li>
+      <li>Investorlar <span class="accent-green">haqiqiy loyihalarga sarmoya kiritadi</span></li>
+      <li>Hammasi — <span class="accent-green">bitta joyda, xavfsiz, oddiy</span></li>
+    </ul>
+  </section>
+
+  <!-- Slayd 4: Qanday ishlaydi? -->
+  <section class="slide" id="slide4">
+    <h2>Qanday ishlaydi?</h2>
+    <ol style="list-style: none; counter-reset: step; text-align: left; max-width: 500px; margin: 1.5rem auto;">
+      <li style="counter-increment: step; margin: 1.2rem 0; position: relative; padding-left: 2.5rem;">
+        <span style="position: absolute; left: 0; top: 0; background: #10b981; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">1</span>
+        Ro‘yxatdan o‘ting — bepul.
+      </li>
+      <li style="counter-increment: step; margin: 1.2rem 0; position: relative; padding-left: 2.5rem;">
+        <span style="position: absolute; left: 0; top: 0; background: #10b981; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">2</span>
+        Profil yarating — mutaxassis, startapchi yoki investor.
+      </li>
+      <li style="counter-increment: step; margin: 1.2rem 0; position: relative; padding-left: 2.5rem;">
+        <span style="position: absolute; left: 0; top: 0; background: #10b981; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">3</span>
+        E’lon qiling yoki qidiring — ish, jamoa, g‘oya, mablag‘.
+      </li>
+      <li style="counter-increment: step; margin: 1.2rem 0; position: relative; padding-left: 2.5rem;">
+        <span style="position: absolute; left: 0; top: 0; background: #10b981; color: #000; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">4</span>
+        To‘g‘ri odam bilan aloqaga chiqing — bevosita.
+      </li>
+    </ol>
+  </section>
+
+  <!-- Slayd 5: Nega aynan biz? -->
+  <section class="slide" id="slide5">
+    <h2>Nega aynan biz?</h2>
+    <ul>
+      <li><span class="accent-green">✅</span> Bir joyda hamma narsa</li>
+      <li><span class="accent-green">🌍</span> Global — O‘zbekiston ham, butun dunyo ham</li>
+      <li><span class="accent-green">🛡️</span> Ishonchli profil tekshiruvi tizimi</li>
+      <li><span class="accent-green">🤖</span> Kelajakda — sun’iy intellekt yordamida moslik</li>
+      <li><span class="accent-green">📱</span> Oddiy, tezkor, mobilga mos dizayn</li>
+    </ul>
+  </section>
+
+  <!-- Slayd 6: Kimlar uchun? -->
+  <section class="slide" id="slide6">
+    <h2>Kimlar uchun?</h2>
+    <ul>
+      <li><span class="accent-red">👨‍💻</span> Mutaxassislar — ish qidirayotganlar</li>
+      <li><span class="accent-red">🧠</span> Startapchilar — g‘oyasi bor, lekin jamoasi yo‘q</li>
+      <li><span class="accent-red">💰</span> Angel investorlar & VC fondlar</li>
+      <li><span class="accent-red">🏢</span> Kichik va o‘rta biznes egalari</li>
+    </ul>
+  </section>
+
+  <!-- Slayd 7: Biznes modeli -->
+  <section class="slide" id="slide7">
+    <h2>Biznes modeli</h2>
+    <p><span class="highlight">Obuna:</span></p>
+    <p>O‘zbekiston: <span class="accent-green">$5/oy</span></p>
+    <p>Xalqaro: <span class="accent-green">$15/oy</span></p>
+    <p><span class="highlight">E’lonlar:</span> <span class="accent-green">$6</span> — 30 kun</p>
+    <p style="margin-top: 1.5rem;"><span class="highlight">Kelajakda:</span> Crowdfunding komissiyasi, Premium treninglar</p>
+    <p style="margin-top: 1rem;">Maqsad: Foydali, lekin arzon — kirish past, foyda katta.</p>
+  </section>
+
+  <!-- Slayd 8: Kelajak rejalari -->
+  <section class="slide" id="slide8">
+    <h2>Kelajak rejalari</h2>
+    <p>2025: Platforma ishga tushdi</p>
+    <p>2026:</p>
+    <ul style="margin-top: 0.5rem;">
+      <li>Onlayn treninglar</li>
+      <li>Crowdfunding tizimi</li>
+      <li>AI moslik tavsiyasi</li>
+    </ul>
+    <p>2027:</p>
+    <ul style="margin-top: 0.5rem;">
+      <li>Mobil ilova</li>
+      <li>100 000+ foydalanuvchi</li>
+    </ul>
+    <p style="margin-top: 1.5rem;"><span class="highlight">Uzoq muddatli maqsad:</span> Hamkorlik madaniyatini butun dunyoga tarqatish.</p>
+  </section>
+
+  <!-- Slayd 9: Yakuniy so‘z -->
+  <section class="slide" id="slide9">
+    <p style="font-size: 1.6rem; font-style: italic; margin-bottom: 2rem;">
+      "Bu — ish topish joyi emas. Bu — kelajak qurish maydonchasi."
+    </p>
+    <p style="font-size: 1.3rem; margin-bottom: 1.5rem;">
+      Siz ham qo‘shiling. Birgalikda kuchliroq bo‘lamiz.
+    </p>
+  </section>
+
+  <!-- 🌐 GLOBAL FOOTER — EN PASTDA -->
+  <div class="global-footer">
+    © 2025 Hamkor. Barcha huquqlar himoyalangan.
+  </div>
+
+</body>
+</html>
+
+
